@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home_Folder</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    
+</head>
+<body>
+    <nav>
+    <img src="image/IMG-20250419-WA0008-removebg-preview__1_-removebg-preview.png" alt="">
+   <div class="navigation">
+    <img id="menu-btn" onclick="side()" src="image/menu.png" alt="">
+      <ul>
+        <i id="menu-close" onclick="menu()" class="fa-solid fa-xmark"></i>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+   </div>
+    </nav>
+    <section id="contact">
+        <h2><span>C</span>ontact Us</h2>
+    </section>
+
+    <section id="contact_detail">
+          <div class="getin">
+              <h2>Get in touch</h2>
+              <p>Looking for help? Fill the form and start a new adventure.</p>
+
+           <div class="getin_details">
+            <h3>Headquarters</h3>
+            <div>
+              <i class="fas fa-home get"></i>
+              <p>Abdul Azeez Arisekola Mosque Road, Adeniji Street Agbowo Ibadan, Oyo State 200285 </p>
+            </div>
+              <h3>Phone</h3>
+            <div>
+              <i class="fas fa-phone get"></i>
+              <p>(+234)8103287486 <br> (+234)7070135778</p>
+            </div>
+              <h3>Email</h3>
+            <div>
+              <i class="fas fa-envelope-open-text get"></i>
+               <p>mondayehinola@gmail.com <br> mondaylekan37@gmail.com</p>
+            </div>
+               <h3>Follow Us</h3>
+                <div class="pro-link">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-whatsapp"></i>
+                 <i class="fa-brands fa-behance"></i>
+            </div>
+           </div>   
+        </div>
+
+        <div class="container">
+           <h4>Let's Connect</h4>
+           <p>The art of conversation is the art of hearing as well as being heard</p>
+           <div class="form-row">
+          <input type="text" name="NAME" placeholder="Your Name">
+          <input type="email" name="EMAIL" placeholder="Email">
+          </div>
+          <div class="form-col">
+          <input type="text" name="SUBJECT" placeholder="Subject">
+          </div>
+           <div class="form-col">
+          <textarea name="" id="" cols="30" rows="8" placeholder="How can we help?"></textarea>
+          </div>
+          <div class="form-col">
+          <button>Send Message</button>
+          </div>
+        </div>
+    </section>
+    <section id="maps">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2022273.8263058!2d1.1206804263750574!3d8.126553535952814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1036e55e45fb9a45%3A0x9c6be1902ef005e9!2sOyo!5e0!3m2!1sen!2sng!4v1760293366134!5m2!1sen!2sng"  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+   
+  <footer>
+          <div class="footer-col">
+            <h3>Top Product</h3>
+            <li>Clippers and Trimmers</li>
+            <li>Barbering Kits and Accessories</li>
+            <li>Beard Care Product</li>
+            <li>Other Essential Product</li>
+          </div>
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <li>Barbering Communities</li>
+            <li>Tutorial and Guide</li>
+            <li>Product Review</li>
+            <li>Online Shopping</li>
+          </div>
+          <div class="footer-col">
+            <h3>Features</h3>
+            <li>Personalized Service</li>
+            <li>Expert Advice</li>
+            <li>Customization</li>
+            <li>Quality Product</li>
+          </div>
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <li>Barbering Association</li>
+            <li>Educational Resources</li>
+            <li>Tools and Equipment</li>
+            <li>Online Resources</li>
+          </div>
+          <div class="footer-col">
+            <h3>Newsletter</h3>
+            <p>You can trust us. we only send promo offers</p>
+            <div class="subscribe">
+                <input type="text" placeholder="Your Email Address">
+                <a href="#" class="yellow">SUBSCRIBE</a>
+            </div>
+         </div>
+
+          <div class="copyright">
+            <p>
+                copyright  &copy;2021 All right reserved | This template is made by Barb2etc</p>
+            <div class="pro-link">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            </div>
+  </footer>
+
+   <script>
+     function side(){
+        const sidebar = document.querySelector("nav .navigation ul")
+        sidebar.style.display = "flex"
+       }
+       function menu(){
+        const sidebar = document.querySelector("nav .navigation ul")
+        sidebar.style.display = "none"
+       }
+
+   </script>
+ </body>
+ </html>

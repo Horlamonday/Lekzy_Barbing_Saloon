@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About_Folder</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    
+</head>
+<body>
+    <nav>
+    <img src="image/IMG-20250419-WA0008-removebg-preview__1_-removebg-preview.png" alt="">
+   <div class="navigation">
+    <img id="menu-btn" onclick="side()" src="image/menu.png" alt="">
+      <ul>
+        <i id="menu-close" onclick="menu()" class="fa-solid fa-xmark"></i>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+   </div>
+    </nav>
+
+    <section id="About">
+        <h2><span>L</span>ekzy <span>B</span>arbing <span>S</span>aloon</h2>
+    </section>
+
+    <section id="About_Us">
+       <h1>About Us</h1>
+      <div class="big_box">
+         <img class="images" src="image/IMG-20250828-WA0029.jpg">
+        <div class="box_1">
+          <h3>Welcome To Our Website</h3>
+          <p>Lekzy barbing saloon is where styles meets Precision. stepping into lekzy barbing saloon you experience top-notch grooming services that leave you looking sharp and feeling confident. our skilled barbers use cutting-edge techniques and premium products to craft personalized looks that suit your unique style. From fades to designs, our team is dedicated to delivering exceptional results. Relax in our welcoming atmosphere and let us work our magic.</p>
+            <div class="btn">
+            <a class="blue" href="#">More</a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+        <h1>Features About Us</h1>
+        <p>Experince the art of grooming, where every cut tells a story</p>
+        <div class="containers">
+            <div class="small-container">
+                 <i class="fa fa-book"></i>
+                <h3>MISSION</h3>
+                <p>Our mission is to provide exceptional grooming services with precision, creativity and personalized care. We strive to deliver outstanding customer experiences, build lasting relationships, and make our clients look and feel their best.</p>
+            </div>
+
+              
+            <div class="smaller-container">
+              <i class="fa fa-earth"></i>
+                <h3>VISION</h3>
+                <p>Our vision is to become the leading barbing salon in nigeria, renowned for exceptional service, innovative styles, and unwavering commitment to customer satisfaction. We envision a future where every client leaves feeling confident, refreshed, and valued.</p>
+            </div>
+
+            <div class="smallest-container">
+               <i class="fa fa-pen"></i>
+                <h3>ACHIEVEMENTS</h3>
+                <p>Lekzy Barbing Saloon is proud to announce its achievement of consistently delivering exceptional service to its clients, exceeding expectations and building a loyal customer base. Our team of skilled barbers has demonstrated a commitment to quality, attention to detail, and a passion for providing outstanding experience 
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+  <footer>
+          <div class="footer-col">
+            <h3>Top Product</h3>
+            <li>Clippers and Trimmers</li>
+            <li>Barbering Kits and Accessories</li>
+            <li>Beard Care Product</li>
+            <li>Other Essential Product</li>
+          </div>
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <li>Barbering Communities</li>
+            <li>Tutorial and Guide</li>
+            <li>Product Review</li>
+            <li>Online Shopping</li>
+          </div>
+          <div class="footer-col">
+            <h3>Features</h3>
+            <li>Personalized Service</li>
+            <li>Expert Advice</li>
+            <li>Customization</li>
+            <li>Quality Product</li>
+          </div>
+          <div class="footer-col">
+            <h3>Resources</h3>
+            <li>Barbering Association</li>
+            <li>Educational Resources</li>
+            <li>Tools and Equipment</li>
+            <li>Online Resources</li>
+          </div>
+          <div class="footer-col">
+            <h3>Newsletter</h3>
+            <p>You can trust us. we only send promo offers</p>
+            <div class="subscribe">
+                <input type="text" placeholder="Your Email Address">
+                <a href="#" class="yellow">SUBSCRIBE</a>
+            </div>
+         </div>
+
+          <div class="copyright">
+            <p>copyright  &copy;2021 All right reserved | This template is made by Barb2etc</p>
+            <div class="pro-link">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            </div>
+  </footer>
+
+   <script>
+     function side(){
+        const sidebar = document.querySelector("nav .navigation ul")
+        sidebar.style.display = "flex"
+       }
+       function menu(){
+        const sidebar = document.querySelector("nav .navigation ul")
+        sidebar.style.display = "none"
+       }
+
+   </script>
+ </body>
+ </html>
